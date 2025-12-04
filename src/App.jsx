@@ -22,7 +22,9 @@ function App() {
 
     setLoading(true);
     try {
-      const response = await fetch(`http://localhost:8000/mnp?prefix=${prefix}`);
+    
+      const response = await fetch(`https://mnpdetection.onrender.com/mnp?prefix=${prefix}`);
+
       const data = await response.json();
       setResult(data);
     } catch (err) {
